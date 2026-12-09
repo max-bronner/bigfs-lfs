@@ -45,23 +45,17 @@ On macOS, use Cmd instead of Ctrl.
 
 ## FAQ
 
-**Does bigFS change my game files?**
-No. The archives that came with the game are read-only. Your own archives can be edited wherever they are.
-
 **bigFS doesn't find my game.**
 Run **bigFS: Find Game Installs…** from Ctrl+Shift+P. If that finds nothing, set `bigfs.baseGameFolder` (ROTWK) and `bigfs.underlyingGameFolder` (BFME II) in the settings.
 
 **bigFS does nothing in my folder.**
-bigFS only runs in trusted folders. If VS Code shows *Restricted Mode*, click it and trust the folder.
+bigFS only runs in trusted folders, because it can start the game and other programs named in a folder's settings. Trust only your actual game installs, not other folders such as downloaded mods: if VS Code shows *Restricted Mode* in a game install, click it and trust that folder.
 
 **I can't save an archive in the game folder.**
 Windows makes Program Files read-only. Click **Allow Changes…** on the error, run VS Code as administrator, or keep your mod elsewhere and start the game with `-mod`.
 
 **Which games does bigFS support?**
-The Battle for Middle-earth, The Battle for Middle-earth II and The Rise of the Witch-king. bigFS ships no game content, so you need your own installation.
-
-**Can I use bigFS in German?**
-Yes. bigFS follows VS Code's display language and comes in English and German.
+The Battle for Middle-earth II and The Rise of the Witch-king. bigFS ships no game content, so you need your own installation.
 
 **How do I update bigFS?**
 VS Code updates it automatically. If you installed it from a .vsix, install the newer .vsix the same way.
