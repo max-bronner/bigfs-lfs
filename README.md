@@ -6,13 +6,9 @@ Install VS Code, then add [bigFS](https://marketplace.visualstudio.com/items?ite
 
 ## 1. Download VS Code
 
-Go to [code.visualstudio.com/download](https://code.visualstudio.com/download) and click the button for your system.
+Go to [code.visualstudio.com/download](https://code.visualstudio.com/download), click the button for your system, then open the downloaded file.
 
 ![The Windows download button marked](images/02-click-windows.jpg)
-
-When the download finishes, open the file.
-
-![The finished download marked](images/03-open-installer.jpg)
 
 ## 2. Install VS Code
 
