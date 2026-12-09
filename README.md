@@ -1,6 +1,6 @@
 # How to install bigFS in VS Code
 
-Install VS Code, then add bigFS from the Extensions view. The yellow frame in each screenshot marks what to click. If VS Code or its Marketplace is blocked in your country, see the [workaround](#workaround-vs-code-blocked-in-your-country) at the end.
+Install VS Code, then add bigFS from the Extensions view. The yellow frames in the screenshots mark what to click, numbered in the order of the steps. If VS Code or its Marketplace is blocked in your country, see the [workaround](#workaround-vs-code-blocked-in-your-country) at the end.
 
 [![Video walkthrough: click to open the full video](images/walkthrough.gif)](bigfs-install-guide.mp4)
 
@@ -14,29 +14,18 @@ Go to [code.visualstudio.com/download](https://code.visualstudio.com/download), 
 
 ## bigFS
 
+![Extensions view with bigFS found, numbered](images/bigfs-1-marketplace.jpg)
+
 1. Click **Extensions** in the left bar (Ctrl+Shift+X).
-
-   ![The Extensions icon marked](images/05-extensions.jpg)
-
 2. Type `bigFS` into the search box.
+3. Click **Install** on **bigFS** by **max-bronner**.
 
-   ![The search box with bigFS typed in](images/06-search.jpg)
+![bigFS opened, numbered](images/bigfs-2-open.jpg)
 
-3. Click **bigFS** by **max-bronner**.
+1. Click the new bigFS icon in the left bar.
+2. Click **Open Folder** and choose your mod folder.
 
-   ![The bigFS result marked](images/07-result.jpg)
-
-4. Click **Install**.
-
-   ![The Install button marked](images/08-install.jpg)
-
-5. Click the new bigFS icon in the left bar.
-
-   ![The bigFS icon marked](images/09-bigfs-icon.jpg)
-
-6. Click **Open Folder** and choose your mod folder. Then press **Ctrl+Shift+P**, run **bigFS: Find Game Installs…** and pick your game. Your mod's and the game's archives now show in **BIG Archives**.
-
-   ![The Open Folder button marked](images/10-open-folder.jpg)
+Then press **Ctrl+Shift+P**, run **bigFS: Find Game Installs…** and pick your game. Your mod's and the game's archives now show in **BIG Archives**.
 
 ## Useful shortcuts
 
@@ -85,6 +74,11 @@ VS Code updates it automatically. If you installed it from a .vsix, install the 
 
 ## Workaround: VS Code blocked in your country
 
-Download `bigfs-<version>.vsix` from the [bigFS releases](https://github.com/max-bronner/bigFS-vscode/releases). In Extensions, click **···**, choose **Install from VSIX…** and pick the file. If you can't download VS Code itself, [VSCodium](https://vscodium.com) is the same editor and installs the .vsix the same way.
+Download `bigfs-<version>.vsix` from the [bigFS releases](https://github.com/max-bronner/bigFS-vscode/releases). Then in **Extensions**:
 
-![Install from VSIX marked](images/11-install-from-vsix.jpg)
+![Install from VSIX, numbered](images/vsix-install.jpg)
+
+1. Click **···** at the top of the panel.
+2. Choose **Install from VSIX…** and pick the downloaded file.
+
+If you can't download VS Code itself, [VSCodium](https://vscodium.com) is the same editor and installs the .vsix the same way.
