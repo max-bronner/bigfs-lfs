@@ -2,9 +2,7 @@
 
 Install VS Code, then add bigFS from the Extensions view. The yellow frames in the screenshots mark what to click, numbered in the order of the steps. If VS Code or its Marketplace is blocked in your country, see the [workaround](#workaround-vs-code-blocked-in-your-country) at the end.
 
-[![Video walkthrough: click to open the full video](images/walkthrough.gif)](bigfs-install-guide.mp4)
-
-*Click the animation to open the full video (38 s).*
+<video controls width="100%" poster="https://raw.githubusercontent.com/max-bronner/bigfs-lfs/main/images/bigfs-1-marketplace.jpg" src="https://raw.githubusercontent.com/max-bronner/bigfs-lfs/main/bigfs-install-guide.mp4"></video>
 
 ## VS Code
 
