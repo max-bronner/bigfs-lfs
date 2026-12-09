@@ -38,12 +38,6 @@ Then press **Ctrl+Shift+P**, run **bigFS: Find Game Installs…** and pick your 
 | Ctrl+hover | Preview the definition without leaving the file |
 | Shift+F12 | List every reference to a name |
 | Alt+F12 | Peek the definition inline |
-| F2 | Rename a name everywhere it's used |
-| Alt+Left | Jump back to where you were |
-| Ctrl+Shift+O | Jump to a block in the current INI file |
-| Ctrl+Shift+M | Show all problems (unknown fields, missing references) |
-| Ctrl+Shift+F | Search in loose files; for text inside archives use **Search in Archives** |
-| Ctrl+B | Show or hide the side bar |
 
 On macOS, use Cmd instead of Ctrl.
 
